@@ -1,19 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Green Earth</title>
-    <link rel="shortcut icon" href="./assets/hero-leaf1.png" type="image/x-icon">
-
-    <!-- font  -->
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Mooli&display=swap"
-      rel="stylesheet"
+      rel="shortcut icon"
+      href="./assets/hero-leaf1.png"
+      type="image/x-icon"
     />
+
+
 
     <!-- tailwind + daisyui  -->
 
@@ -34,22 +31,162 @@
       referrerpolicy="no-referrer"
     />
 
-    <link rel="stylesheet" href="./styles/style.css">
-</head>
+    <style>
+      
+    </style>
+  </head>
 
-<body>
-  <header class="">
+  <body>
+    <header class="bg-green-700 text-white">
+       <div>
+     
+       <ul class="flex justify-between items-center px-16 py-4">
+
+        <h1 >Green Earth</h1>
+        <div class="items-center">
+            
+           <ul class="flex gap-4">
+        <li>About</li>
+        <li>Gallery</li>
+        <li>Plant a Tree</li>
+
+           </ul>
+        </div>
+        <li><button class="nav-btn bg-yellow-300 text-green-700 px-4 py-2 rounded-3xl btn btn-block shadow-none">Plant a Tree</button></li>
+       </ul>
+       </div>
+    </header>
 
 
-  </header>
-<main>
+    <main>
 
-</main>
-<footer>
+<div class="banner bg-[#CFF0DC] px-3 ">
+   <div class="flex pt-16 text-center">
+     <div>
+        <img src="./assets/hero-leaf1.png" class="-mt-16" alt="">
+    </div>
 
-</footer>
+    <div class="mt-9">
+        <h1 class="text-4xl font-bold ">Plant a Tree, Grow a Future</h1>
+        <p class="my-5">Join our mission to plant 1 million trees and make the Earth greener for future
+generations.</p>
+<button class="nav-btn bg-yellow-300 text-green-700 px-4 py-2 rounded-3xl btn shadow-none">Get Involved</button>
+    </div>
 
-<script src="./script/index.js"></script>
-</body>
+    <div>
+        <img src="./assets/hero-leaf2.png" class="-mt-16" alt="">
+    </div>
+   </div>
+</div>
 
+<div class="bg-[#CFF0DC80]">
+<section class=" cards-container ">
+<h1 class="font-semibold text-3xl text-center pt-14 pb-10">Choose Your Trees</h1>
+</section>
+
+<section class="campaign">
+   <h1 class="font-semibold text-3xl text-center pt-14 pb-10">About the Campaign</h1>
+   
+   <div class="flex justify-around items-center px-40 gap-8 pb-20">
+     <div>
+    <img src="./assets/about.png" class="max-w-2xl" alt="">
+   </div>
+
+   <div class="text-black/70">
+    <p >
+        Green Earth is a global tree plantation initiative dedicated to fighting climate change. Since our start, we’ve planted over 500,000 trees worldwide. By joining our campaign, you help restore forests, create habitats for wildlife, and combat global warming.
+    </p>
+    <p class="mt-6">
+<ul class="list-disc pl-8 " pl-5>
+    <li>Restoration of natural habitats
+
+</li>
+    <li>Improvement of air quality</li>
+    <li>Support for local communities</li>
+</ul>
+    </p>
+   </div>
+   </div>
+  
+
+</section>
+
+<section class="impacts bg-[#CFF0DC] ">
+<h1 class="font-semibold text-3xl text-center pt-14 pb-10 ">Our Impact</h1>
+
+<div class="flex items-center justify-center gap-6 pb-20 ">
+
+    <div class="">
+        <div class="card bg-base-100 w-80 shadow-sm hover:bg-[#aae8c3] transition-all duration-300 cursor-pointer hover:scale-105 hover:shadow-2xl">
+  <div class="card-body items-center">
+    <p class="text-2xl text-green-700 font-semibold ">500K+</p>
+    <p>Trees Planted</p>
+  </div>
+</div>
+</div>
+    <div >
+         <div class="card bg-base-100 w-80   shadow-sm hover:bg-[#aae8c3] transition-all duration-300 cursor-pointer hover:scale-105 hover:shadow-2xl">
+  <div class="card-body items-center">
+    <p class="text-2xl text-green-700 font-semibold ">120+</p>
+    <p>Communities Involved</p>
+  </div>
+</div>
+    </div>
+    <div> <div class="card bg-base-100  w-80 shadow-sm hover:bg-[#aae8c3] transition-all duration-300 cursor-pointer hover:scale-105 hover:shadow-2xl">
+  <div class="card-body items-center">
+    <p class="text-2xl text-green-700 font-semibold ">30+</p>
+    <p>Countries Reached</p>
+  </div>
+</div>
+</div>
+</div>
+</section>
+
+
+</div>
+
+
+    </main>
+    <footer>
+
+        <section class="footer bg-[#166534] items-center text-center flex flex-col pb-20">
+
+
+    
+    <h1 class=" text-center pt-20 text-3xl text-white font-semibold  ">Plant a Tree Today</h1>
+
+    <div>
+    <fieldset class="fieldset bg-base-200  rounded-box min-w-96 px-4 py-4 bg-[#15803D]  shadow-none    ">
+ 
+
+ 
+  <input type="text" class="input w-full" placeholder="Your Name" />
+
+ 
+  <input type="text" class="input w-full" placeholder="Your Email Address" />
+
+ <select class="w-full  bg-white text-gray-900 focus:outline-none pl-2 py-3  rounded-md "  placeholder="Your Email Address" input type="text">
+      <option value="">Number of Plants</option>
+       <option>1 Plant -$10</option>
+            <option>10 Plants -$80</option>
+                 <option>100 Plants - $400</option>
+    
+    </select>
+
+
+  <button class=" bg-yellow-400 text-green-700 px-3 py-1 my-1 rounded-3xl btn btn-block shadow-none">Donate Now</button>
+</fieldset>
+
+</div>
+
+        </section>
+
+        <div class="bg-[#14532D]">
+          <p class="text-white py-4 text-center">
+            © 2025 Green Earth. All Rights Reserved.
+          </p>
+        </div>
+    </footer>
+    <script src="./script/index.js"></script>
+  </body>
 </html>
